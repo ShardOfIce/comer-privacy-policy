@@ -20,21 +20,21 @@
 </head>
 <body>
 <h1>Privacy Policy</h1>
-<p class="meta">Application: <strong>Talk Fluent</strong> (package <code>com.shardofice.comer</code>)<br>
+<p class="meta">Application: <strong>Talk Fluent</strong> for Android, iPhone and iPad (<code>com.shardofice.comer</code>)<br>
 Provider: Aleksandr Kazanov pr Šiljakovac, Šiljakovac, Serbia (“Talk Fluent”, “we”, “us”).<br>
-Last updated: 24 December 2026</p>
+Last updated: 27 December 2026</p>
 
 <p>This Privacy Policy explains what information Talk Fluent (the “App”) collects, how we use it, who processes it for us, how long we keep it, and how you can delete it. By using the App, you agree to the practices described here.</p>
 
 <h2>1. Information we collect</h2>
 <ul>
-  <li><strong>Account.</strong> When you first open the App, an anonymous account is created for you automatically (Firebase Authentication) and identified by a random account ID. If you choose to sign in with Google, Google provides your email address, name and profile photo to Firebase Authentication; the App itself only uses your email address (to show which account you are signed in with and to pre-fill the reply address of a support request).</li>
+  <li><strong>Account.</strong> When you first open the App, an anonymous account is created for you automatically (Firebase Authentication) and identified by a random account ID. If you choose to sign in with Google, Google provides your email address, name and profile photo to Firebase Authentication. If you choose to sign in with Apple (on iPhone and iPad), Apple provides your email address, or a relay address if you prefer to hide yours. The App itself only uses your email address (to show which account you are signed in with and to pre-fill the reply address of a support request).</li>
   <li><strong>Messages and voice.</strong> The text you type in chats, and your voice during a voice call (recorded only while a call is active, after you allow microphone access), are sent to our servers to generate replies, corrections, explanations, translations and transcriptions. They are processed in real time and are <strong>not stored on our servers</strong>, except a reply you report (see “Reports” below). Your chats and saved words are stored on your device.</li>
-  <li><strong>Learning preferences.</strong> Your native language, the language you practise and your level. Interests, age and gender you may enter stay on your device.</li>
-  <li><strong>Coins, rewards and purchases.</strong> Your coin balance, daily-reward streak, the number of rewarded ads watched per day, and records of verified Google Play purchases (product and purchase token). We never receive your payment-card details.</li>
-  <li><strong>Device identifier.</strong> Your device’s Android ID, which our server immediately converts into a one-way hash. It lets us restore your coins after you clear the App’s data or reinstall it, and prevents welcome coins from being claimed repeatedly.</li>
+  <li><strong>Learning preferences.</strong> Your native language, the language you practise, your level and the interests you choose. They are sent together with your messages, so that companions can adapt to you. Age and gender you may enter stay on your device.</li>
+  <li><strong>Coins, rewards and purchases.</strong> Your coin balance, daily-reward streak, the number of rewarded ads watched per day, and records of verified Google Play and App Store purchases (product and purchase token or transaction ID). We never receive your payment-card details.</li>
+  <li><strong>Device identifier.</strong> On Android, your device’s Android ID; on iPhone and iPad, a random ID that the App creates and keeps in the device’s Keychain. Our server immediately converts it into a one-way hash. It lets us restore your coins after you clear the App’s data or reinstall it, and prevents welcome coins from being claimed repeatedly.</li>
   <li><strong>Usage statistics.</strong> Counts only: number of messages, saved words and chats, which companions you chat with, your languages and the time of your last use, linked to your account ID. We also use Firebase Analytics, which records events such as completing onboarding, sending a message or starting a call, together with an app-instance identifier and basic device information.</li>
-  <li><strong>Advertising.</strong> If you choose to watch a rewarded ad to earn coins, Google AdMob may collect your device’s advertising ID, approximate location derived from your IP address, and information about your interaction with the ad. In the EEA, the UK and Switzerland we ask for your consent before ads are personalised.</li>
+  <li><strong>Advertising.</strong> If you choose to watch a rewarded ad to earn coins, Google AdMob may collect your device’s advertising ID, approximate location derived from your IP address, and information about your interaction with the ad. On iPhone and iPad the advertising ID is available only if you allow tracking when asked. In the EEA, the UK and Switzerland we ask for your consent before ads are personalised.</li>
   <li><strong>Diagnostics.</strong> Crash reports and basic device information (Firebase Crashlytics), so we can fix problems.</li>
   <li><strong>Reports.</strong> If you report a reply of an AI companion, we receive and store the text of that reply, the companion’s name, your languages, your account ID and the App version. The rest of the chat is not sent.</li>
   <li><strong>Support requests.</strong> The text of your request, the email address you give us (optional), your account ID and the App version. Feedback you leave in the introductory tour contains only the text and your languages.</li>
@@ -43,7 +43,7 @@ Last updated: 24 December 2026</p>
 <h2>2. How we use your information</h2>
 <ul>
   <li>To provide the App: AI conversation partners, corrections and explanations, translation, voice calls, word games and your vocabulary.</li>
-  <li>To keep your account, coin balance, rewards and purchases, to verify purchases with Google Play, and to prevent fraud and abuse.</li>
+  <li>To keep your account, coin balance, rewards and purchases, to verify purchases with Google Play or the App Store, and to prevent fraud and abuse.</li>
   <li>To show rewarded ads you choose to watch.</li>
   <li>To understand how the App is used, fix crashes and improve the App.</li>
   <li>To answer your support requests, and to review reported replies and keep the App safe.</li>
@@ -53,9 +53,11 @@ Last updated: 24 December 2026</p>
 <h2>3. Who processes your information</h2>
 <p>We do not sell your personal data. We use these service providers, who process data on our behalf:</p>
 <ul>
-  <li><strong>OpenAI</strong> (United States) — receives your chat messages, voice audio during calls and the words you look up, through our backend, to generate replies and transcriptions. See <a href="https://openai.com/policies/privacy-policy">openai.com/policies/privacy-policy</a>.</li>
+  <li><strong>OpenAI</strong> (United States) — receives your chat messages, voice audio during calls and the words you look up, together with your languages, level and interests, through our backend, to generate replies and transcriptions. Your email address and account ID are not sent to it. See <a href="https://openai.com/policies/privacy-policy">openai.com/policies/privacy-policy</a>.</li>
   <li><strong>Google</strong> — Firebase (Authentication, Realtime Database in the EU (europe-west1), Cloud Functions in the US (us-central1), Analytics, Crashlytics, App Check), Google Cloud Translation, Google Play Billing, and Google AdMob. See <a href="https://policies.google.com/privacy">policies.google.com/privacy</a> and <a href="https://firebase.google.com/support/privacy">firebase.google.com/support/privacy</a>. When you watch a rewarded ad, AdMob may use the data described above for advertising under Google’s own policies.</li>
+  <li><strong>Apple</strong> — Sign in with Apple, App Store purchases and App Attest, on iPhone and iPad. See <a href="https://www.apple.com/legal/privacy/">apple.com/legal/privacy</a>.</li>
 </ul>
+<p>On iPhone and iPad the App names OpenAI and Google and asks for your permission before it sends them anything you write or say. To withdraw this permission, delete your account in the App (section 6).</p>
 <p>We may also disclose information if required by law or to protect rights, safety and security.</p>
 
 <h2>4. International transfers</h2>
@@ -66,7 +68,7 @@ Last updated: 24 December 2026</p>
   <li>Chats and saved words: on your device, until you delete them or the App’s data.</li>
   <li>Account, coins, rewards, purchase records, usage statistics, support requests and reports: until you delete your account.</li>
   <li>Crash reports: up to 90 days.</li>
-  <li>After you delete your account we keep only data that no longer identifies you: one-way hashes of credited purchase tokens and of your device ID with a “deleted” mark, so purchases can’t be credited twice and welcome coins aren’t granted again. Google Play keeps its own records of your orders.</li>
+  <li>After you delete your account we keep only data that no longer identifies you: one-way hashes of credited Google Play purchase tokens, the transaction IDs of credited App Store purchases, and a one-way hash of your device ID with a “deleted” mark, so purchases can’t be credited twice and welcome coins aren’t granted again. Google Play and Apple keep their own records of your orders.</li>
 </ul>
 
 <h2>6. Deleting your account</h2>
